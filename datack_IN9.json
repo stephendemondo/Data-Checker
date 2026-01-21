@@ -1,0 +1,38 @@
+
+{
+"custom_types": {
+    "part_number": "(?i)^[P,N]{2,3}-\\d{4,5}$",        
+    "sku": "(?i)^SKU-\\d{3,6}$",                       
+    "customer_number": "(?i)^CUST-?\\d{5}$",           
+    "product_code": "(?i)^PROD-?[A-Za-z0-9]{3,5}$",             
+    "invoice_id": "(?i)^INV-\\d{4,7}$",                
+    "serial_number": "(?i)^SN-[A-Z0-9]{10}$",          
+    "hex-like" :  "(?i)^ID-[A-F0-9]{8}$",
+    "datecode" : "(?i)^DT-\\d{4}-\\d{2}-\\d{2}$",
+    "mixedoptdash" : "(?i)^X-[A-Z0-9]{4,6}-[A-Z]{2}$"
+  },
+  "match_order": [
+    "custom",
+    "boolean", 
+    "zipcode",
+    "int",  
+    "date",
+    "datetime",
+    "time",
+    "ip_address",
+     "phone_US", "phone_INT", "phone_EU",
+    "email",
+    "url",
+    "currency",
+    "uuid",
+    "hexadecimal",
+    "percentage",
+    "scientific_notation",
+    
+    "float",
+
+    "file_path",
+    "hashtag",
+    "social_handle"
+  ]
+}
